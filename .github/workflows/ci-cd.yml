@@ -34,7 +34,7 @@ jobs:
     needs: test
     runs-on: ubuntu-latest
     env:
-      IMAGE_NAME: ghcr.io/${{ Akuma618/shorty-api }} # Ej: ghcr.io/akuma618/shorty-api
+      IMAGE_NAME: ghcr.io/Akuma618/shorty-api # Ej: ghcr.io/akuma618/shorty-api
     steps:
       - name: Checkout
         uses: actions/checkout@v4
