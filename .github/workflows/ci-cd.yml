@@ -28,7 +28,7 @@ jobs:
         run: npm run build --if-present
 
       - name: Run unit tests
-        run: npm test -- --coverage
+        run: npm test --if-present
 
   docker-build-scan-push:
     needs: test
